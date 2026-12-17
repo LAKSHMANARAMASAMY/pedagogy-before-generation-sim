@@ -1,6 +1,6 @@
 # Pedagogy Before Generation: simulation code
 
-Simulation code accompanying the article "Pedagogy Before Generation: A Pedagogically Grounded Agentic AI Framework for Personalized and Adaptive Learning in Higher Education, with a Simulation-Based Design Verification" by Princess Maria John, J. Jeyaboopathiraja, Amala Jayanthi M, and Lakshmana Kumar Ramasamy.
+Simulation code accompanying the article "Pedagogy Before Generation: A Pedagogically Grounded Agentic AI Framework for Personalized and Adaptive Learning in Higher Education, with a Simulation-Based Design Verification" by Princess Maria John, J. Jeyaboopathiraja, Amala Jayanthi Maria Soosai, and Lakshmana Kumar Ramasamy.
 
 The code simulates learners in an eight-topic Python course under three conditions (A: conventional curriculum, B: unguided LLM assistant, C: the proposed framework), runs four ablations of the framework, and reproduces all results reported in Tables 5–7 and Figures 6–10 of the article.
 
