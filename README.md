@@ -1,8 +1,8 @@
 # Pedagogy Before Generation: simulation code
 
-This is the simulation code for the article *"Pedagogy Before Generation: A Pedagogically Grounded Agentic AI Framework for Personalized and Adaptive Learning in Higher Education, with a Simulation-Based Design Verification"* by P. M. John, A. J. M. and L. K. Ramasamy.
+Simulation code accompanying the article "Pedagogy Before Generation: A Pedagogically Grounded Agentic AI Framework for Personalized and Adaptive Learning in Higher Education, with a Simulation-Based Design Verification" by Princess Maria John, J. Jeyaboopathiraja, Amala Jayanthi M, and Lakshmana Kumar Ramasamy.
 
-The code implements the simulated learners, the three conditions (A conventional, B LLM assistant, C proposed framework), the four ablations of C, and Algorithms 1–4 exactly as described in Section 6 of the article. Running it regenerates every number in Tables 5–7 and Figs. 6–10.
+The code simulates learners in an eight-topic Python course under three conditions (A: conventional curriculum, B: unguided LLM assistant, C: the proposed framework), runs four ablations of the framework, and reproduces all results reported in Tables 5–7 and Figures 6–10 of the article.
 
 ## Requirements
 - Python 3.9 or later
